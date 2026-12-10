@@ -1,0 +1,1 @@
+# acer-gridvista-windows-window-manager
